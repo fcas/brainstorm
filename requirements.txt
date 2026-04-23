@@ -1,6 +1,6 @@
 numpy
 cython
 six
-wheel>=0.22
+wheel>=0.47.0
 mock
 h5py
